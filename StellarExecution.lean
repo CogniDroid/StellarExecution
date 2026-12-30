@@ -9,6 +9,7 @@ import StellarExecution.LateClash
 import StellarExecution.FusionVariables
 import StellarExecution.RobinsonUnifier
 import StellarExecution.FusionLoops
+import StellarExecution.StrandedRays
 import StellarExecution.PieceSymmetry
 import StellarExecution.SkeletonBridge
 import StellarExecution.StagedCut

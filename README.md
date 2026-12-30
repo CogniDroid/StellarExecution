@@ -8,6 +8,7 @@ The document asks when a constellation of stellar resolution, run in two stages,
 - a late clash of unification, where the order matters without any competition (`LateClash`);
 - the order of fusion with variables, for constellations without loops, with Robinson's unification (`FusionVariables`, `RobinsonUnifier`);
 - loops and copies of stars, following Boris Eng's definition of execution: under two conditions, no lost partner and no vanished partner, the two runs make the same diagrams and their results agree up to renaming of variables, with or without competition (`FusionLoops`);
+- a condition both needed and enough in place of the two: a free ray is stranded when its original ray has a partner all at once; when no ray of the first stage has possible partners on both sides, which holds by itself staged by colours, a diagram is correct and saturated exactly when its pieces and its second-stage diagram are and it leaves no ray stranded (`StrandedRays`);
 - the multiplicities, which agree up to the symmetries of the pieces (`PieceSymmetry`, `SkeletonBridge`, `StagedCut`);
 - Girard's own reading, a diagram kept when it leaves no active ray free, where the two conditions are not needed, and trees (`GirardReading`, `TreeCut`).
 
